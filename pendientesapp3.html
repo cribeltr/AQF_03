@@ -408,8 +408,8 @@ function migrate(r){
   if(r.origen==null)r.origen='';
   return r;
 }
-function save(){try{localStorage.setItem('pendientesMP_v2',JSON.stringify(data));flashSaved();}catch(e){}}
-function load(){let s=null;try{s=localStorage.getItem('pendientesMP_v2');}catch(e){}
+function save(){try{localStorage.setItem('pendientesMP_v3',JSON.stringify(data));flashSaved();}catch(e){}}
+function load(){let s=null;try{s=localStorage.getItem('pendientesMP_v3');}catch(e){}
   data=(s?JSON.parse(s):JSON.parse(JSON.stringify(SEED))).map(migrate);}
 function flashSaved(){const e=$('saved');e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),1200);}
 
